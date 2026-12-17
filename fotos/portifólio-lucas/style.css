@@ -1,0 +1,517 @@
+/*cabeçalho*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+
+}
+
+/*corpo inteiro das informações*/
+body{
+    margin: 0px auto;
+    max-width: 1570px;
+    padding: 0px 20px;
+    font-family: 'Roboto', sans-serif;
+    background-color: #020d19;
+    color: #fff;
+
+  
+}
+
+
+
+
+/*nav menu*/
+nav a{
+   
+    text-decoration: none;
+    color: #4da3ff;
+    padding: 10px;
+}
+
+nav a:hover{
+    cursor: pointer;
+    color: #fff;
+    background-color: #4da3ff;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+
+/*logo*/
+
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+
+}
+
+.logo h2{
+    font-size: 56px;
+    background-color: #1677d2;
+    border-radius: 15px;
+    margin-right: 10px;
+    padding: 10px;
+}
+
+.logo .logo-texto{
+    font-size: 25px;
+}
+
+.logo h5{
+   
+    padding: 15px;
+    font-size: 14px;
+    margin-top: -10px;
+}
+
+/*inicio do corpo do site*/
+
+
+.apresentação{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.tituloola{
+    display: block;
+    font-size: 70px;
+    margin-bottom: 15px;
+
+    
+}
+
+.meunome{
+    display: block;
+    font-size: 76px;
+    color: #258cf0;
+}
+
+.descricaoCONTRUINDO{
+    font-size: 36px;
+
+}
+
+.descricao{
+    max-width: 500px;
+    font-size: 22px;
+}
+
+.botoes{
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+ 
+}
+
+.botoes a{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 30px;
+    gap: 10px;
+    border: 2px solid #4da3ff;
+}
+
+.botoes a:hover{
+    cursor: pointer;
+    transform: scale(1.2);
+    background-color: #4da3ff;
+    transition: 0.3s;
+}
+
+
+.início{
+    width: 65%;
+
+
+
+}
+
+.foto-minha{
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.minhafoto{
+    width: 100%;
+    max-width: 450px;
+    border-radius: 10px;
+}
+
+
+
+
+/*parte dos destaques do portifólio*/
+.destaques{
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+
+}
+.destaquescards:hover{
+    background-color: #072a50;
+    transition: 0.3s;
+}
+
+.destaquescards{
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 30px;
+    gap: 20px;
+    padding: 15px;
+    background-color: #0A1B30;
+    border: 1px solid #193751;
+}
+
+.destaques h3{
+    font-size: 18px;
+    margin: 0;
+}
+
+.destaquescards p{
+    font-size: 14px;
+    margin: 5px 0 0;
+}
+
+.destaquescards img{
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.textodestaque{
+    text-align: left;
+}
+
+/*informações*/
+
+.linha-azul{
+    width: 60px; /* Largura:  pixels */
+    height: 10px; /* Altura:  pixels */
+    background-color: #258cf0; 
+    border: none;
+    border-radius: 5px;/*Arredondamento da borda*/
+    margin-left: 0;
+}
+
+
+
+
+.infoindividual:hover{
+    background-color: #8c89aaa6;
+    transition: 0.3s;
+    border-radius: 25px;
+}
+
+.info_sobre_mim{
+    display: flex;
+    background-color: #0A1B30;
+    justify-content: space-between;
+    padding: 25px;
+    gap: 20px;
+    border-radius: 15px;
+}
+
+.infoindividual{
+    flex: 1;
+    min-width: 0;
+}
+
+.linha-branca_vertical{
+    width: 1px;
+    background-color: #193751;
+    border: none;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+
+.titulo-formacao{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.titulo-formacao img{
+    width: 40px;
+}
+
+.curso{
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.curso img{
+    width: 25px;
+    flex-shrink: 0;
+}
+
+.curso h4{
+    margin: 0;
+    font-size: 18px;
+}
+
+.curso p{
+    margin: 3px 0 0;
+    font-size: 16px;
+    color: #c5d1e0;
+}
+
+
+
+/*barras de habilidade*/
+
+.titulo-habilidades{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.titulo-habilidades img{
+ width: 40px;
+
+
+}
+
+
+.habilidades{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.habilidaes-botom{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.habilidaes-botom h5{
+    width: 60px;
+    flex-shrink: 0;
+}
+
+.fundo_da_barra{
+    flex: 1;
+    height: 10px;
+    background-color: #193751;
+    border-radius: 10px;
+}
+
+.progresso1{
+    width: 60%;
+    height: 100%;
+    background-color: #258cf0;
+    border-radius: 10px;
+}
+
+.progresso2{
+    width: 50%;
+    height: 100%;
+    background-color: #258cf0;
+    border-radius: 10px;
+}
+
+.progresso3{
+    width: 30%;
+    height: 100%;
+    background-color: #258cf0;
+    border-radius: 10px;
+}
+
+
+/*inicio da seção projetos*/
+
+
+.PROJETOS{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    border-radius: 15px;
+}
+
+.redes h5{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 12px 0;
+}
+
+.redes img{
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+.PROJETOSTITULO{
+
+  
+    padding: 15px;
+    flex: 1;
+    min-width: 0;
+}
+
+
+
+#contato{
+    min-width: 0;
+    padding: 15px;
+}
+
+.infocontato{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.infocontato img{
+    width: 40px;
+    object-fit: contain;
+}
+
+.redes a{
+    color: #fff;
+    text-decoration: none;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.redes a:hover{
+    color: #4da3ff;
+}
+
+/*fim da seção projetos*/
+
+/*navegação*/
+html{
+    scroll-behavior: smooth;
+}
+
+#sobre, #projetos, #contato, #início{
+    scroll-margin-top: 20px;
+}
+
+/*responsividade*/
+@media(max-width: 1000px){
+    .info_sobre_mim{
+        flex-direction: column;
+    }
+
+    .linha-branca_vertical{
+        width: 100%;
+        height: 1px;
+    }
+
+    .tituloola{
+        font-size: 48px;
+    }
+
+    .meunome{
+        font-size: 52px;
+    }
+
+    .botoes{
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .destaques{
+        flex-wrap: wrap;
+    }
+}
+
+@media(max-width: 768px){
+    header{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .logo h2{
+        font-size: 40px;
+    }
+
+    .logo .logo-texto{
+        font-size: 19px;
+    }
+
+    .logo h5{
+        padding: 5px 0;
+        margin-top: 0;
+    }
+
+    .apresentação{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .início{
+        width: 100%;
+    }
+
+    .foto-minha{
+        width: 100%;
+    }
+
+    .tituloola{
+        font-size: 32px;
+    }
+
+    .meunome{
+        font-size: 38px;
+    }
+
+    .descricaoCONTRUINDO{
+        font-size: 26px;
+    }
+
+    .descricao{
+        font-size: 18px;
+    }
+
+    .destaques{
+        flex-direction: column;
+    }
+
+    .info_sobre_mim{
+        padding: 20px;
+    }
+
+    .PROJETOS{
+        flex-direction: column;
+    }
+
+    .redes h5{
+        overflow-wrap: anywhere;
+    }
+}
+
+@media(prefers-reduced-motion: reduce){
+    html{
+        scroll-behavior: auto;
+    }
+
+    .botoes a:hover{
+        transform: none;
+    }
+}
